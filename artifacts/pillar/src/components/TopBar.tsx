@@ -9,9 +9,9 @@ import { switchViewer } from '../lib/persona'
 
 export function Logo() {
   return (
-    <span className="inline-flex items-center gap-2 text-[14px] font-semibold tracking-tight text-zinc-900">
-      <img src="/favicon.svg" alt="" className="size-5" />
-      Pillar
+    <span aria-label="Mandate" className="inline-flex items-center gap-2.5 text-[14px] font-bold tracking-[0.14em] text-[#101c2e]">
+      <img src="/favicon.svg" alt="" className="size-7" width={28} height={28} />
+      MANDATE
     </span>
   )
 }

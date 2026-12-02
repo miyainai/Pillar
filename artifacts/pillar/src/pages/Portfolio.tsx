@@ -20,6 +20,10 @@ export default function Portfolio() {
 
   return (
     <div>
+      <div className="mb-5 rounded-lg border border-zinc-200 bg-white px-4 py-3 text-[13px] text-zinc-600">
+        <p className="font-medium text-[#101c2e]">Mandate · Interactive product demo</p>
+        <p className="mt-1">Explore a company below, then use View as to try different roles. Fictional sample data; changes stay in this browser.</p>
+      </div>
       <PageHeader title="Portfolio" subtitle={`${me.name} · ${views.length} ${views.length === 1 ? 'company' : 'companies'} assigned`} actions={<ExportButton build={() => portfolioWorkbook(views)} />} />
       <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
         {views.map((v) => {

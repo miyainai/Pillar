@@ -1,12 +1,14 @@
-# Pillar
+# Mandate
 
 **Portfolio company operations and value creation, in one workspace.**
 
-[**Open the live demo**](https://pillar-oct-26-hackathon.replit.app) · [Download the source ZIP](https://github.com/miyainai/Pillar/archive/refs/heads/main.zip) · [Product debrief](docs/Pillar-Debrief.md)
+[**Open the live demo**](https://mandate-nvc.vercel.app) · [Download the source ZIP](https://github.com/miyainai/Pillar/archive/refs/heads/main.zip) · [Product debrief](docs/Pillar-Debrief.md)
+
+Mandate was previously named Pillar. The repository name and internal package and storage identifiers retain their original names for compatibility. The public demo uses Mandate branding.
 
 Built by Miya, Mihir, and Aaron for a Replit hackathon. We all worked in private equity and saw the same problem: updates scattered across emails, spreadsheets, and slide decks, with no shared view of what was moving or who needed to act.
 
-Pillar connects a company's value creation plan to its owners, operating updates, financial targets, and data requests. Deal teams, operating partners, and company management each see a view suited to their role.
+Mandate connects a company's value creation plan to its owners, operating updates, financial targets, and data requests. Deal teams, operating partners, and company management each see a view suited to their role.
 
 > **Hackathon prototype:** this is a working, browser-local demo with fictional data. The role switcher demonstrates workflows; it is not authentication or a production security boundary. Different browsers do not share changes.
 

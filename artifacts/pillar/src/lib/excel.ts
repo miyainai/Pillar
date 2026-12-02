@@ -83,7 +83,7 @@ export async function downloadWorkbook(spec: WorkbookSpec) {
 export async function buildWorkbook(spec: WorkbookSpec): Promise<ArrayBuffer> {
   const ExcelJS = (await import('exceljs')).default
   const wb = new ExcelJS.Workbook()
-  wb.creator = 'Pillar'
+  wb.creator = 'Mandate'
   wb.created = new Date()
 
   const charts: PlacedChart[] = []

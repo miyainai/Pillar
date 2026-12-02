@@ -142,7 +142,7 @@ export default function SetupWizard() {
     <div className="mx-auto max-w-3xl">
       <PageHeader
         title="Set up a new company"
-        subtitle="Day 0: upload the IC memo and model, and Pillar drafts the value creation plan."
+        subtitle="Day 0: upload the IC memo and model, and Mandate drafts the value creation plan."
         actions={
           <Button variant="ghost" onClick={fillDemo} icon={<Sparkles className="size-3.5 text-accent" />}>
             Fill with demo files

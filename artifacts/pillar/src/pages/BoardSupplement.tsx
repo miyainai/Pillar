@@ -180,7 +180,7 @@ export default function BoardSupplement() {
           )
         })}
         <footer className="mt-8 border-t border-zinc-200 pt-3 text-[10.5px] text-zinc-400">
-          Compiled by Pillar from logged updates on {new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}. Run-rate EBITDA in USD millions.{' '}
+          Compiled by Mandate from logged updates on {new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}. Run-rate EBITDA in USD millions.{' '}
           {includeFirm ? 'Internal copy: includes Firm only items. Do not share with management.' : 'Shared items only, suitable for the board deck.'}
         </footer>
       </article>
